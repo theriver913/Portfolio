@@ -891,3 +891,12 @@ body{font-family:"Noto Sans SC","Manrope",sans-serif;background-color:var(--pape
 .section-intro,.about-copy p,.film-feature-description p{color:#5e6c61}
 .about-section .skill-tags span{background:rgba(255,255,255,.42);border-color:rgba(63,92,70,.2)}
 @media(max-width:760px){.hero.storybook-hero{background-image:linear-gradient(180deg,rgba(244,248,206,.68),rgba(244,248,206,.24) 65%,rgba(244,248,206,.6)),url("assets/home-bg.webp");background-position:54% center}.hero-heading h1{font-size:clamp(48px,11vw,76px)!important}}
+
+/* Keep only a few softly drifting flower doodles over the supplied hero artwork */
+.hero-float-flowers{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;opacity:.42}
+.hero-float-flowers svg{width:100%;height:100%;display:block}
+.float-flower{transform-box:fill-box;transform-origin:center;animation:hero-flower-drift 7.5s ease-in-out infinite alternate}
+.float-flower.f2{animation-delay:-2.7s}.float-flower.f3{animation-delay:-4.2s}
+@keyframes hero-flower-drift{from{translate:0 0;rotate:-5deg}to{translate:0 -8px;rotate:6deg}}
+.hero.storybook-hero>*:not(.hero-float-flowers){position:relative;z-index:2}
+@media(max-width:700px){.hero-float-flowers{opacity:.25}}
