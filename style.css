@@ -519,3 +519,17 @@ footer{margin-top:100px}
  .film-feature-redesign .film-feature-description{padding-top:20px}
  .film-feature-redesign .film-watch-row{padding-bottom:16px!important}
 }
+
+
+/* Remove decorative monograms; keep only a plain text name in the header */
+.wordmark.wordmark-name{
+  font:600 11px/1 var(--mono)!important;
+  letter-spacing:.14em!important;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.wordmark.wordmark-name span{display:none!important}
+.hero-stamp{display:none!important}
+@media(max-width:700px){
+  .wordmark.wordmark-name{font-size:10px!important;letter-spacing:.1em!important}
+}
