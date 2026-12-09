@@ -867,3 +867,27 @@ body{
  .hero.storybook-hero{min-height:780px}
  .hero.storybook-hero .hero-index-panel{padding:18px}
 }
+
+/* Softer storybook palette and typography */
+:root{--paper:#f5f4e8;--paper-2:#e8efd2;--ink:#29352f;--muted:#64736a;--line:rgba(41,53,47,.2);--accent:#79cbe3;--coral:#e9a18d;--storybook-lime:#d9ef78;--storybook-blue:#79cbe3;--storybook-yellow:#f5df72}
+body{font-family:"Noto Sans SC","Manrope",sans-serif;background-color:var(--paper);color:var(--ink)}
+.topline{background:rgba(247,248,231,.9);border-color:rgba(41,53,47,.18)}
+.hero.storybook-hero{background-color:#d9ef78;background-image:linear-gradient(90deg,rgba(244,248,206,.88),rgba(244,248,206,.55) 38%,rgba(244,248,206,.04) 76%),linear-gradient(0deg,rgba(244,248,206,.38),transparent 38%),url("assets/home-bg.webp");background-size:cover;background-position:center}
+.hero.storybook-hero:after{opacity:.08}
+.storybook-doodles,.storybook-runner,.case-illustration{display:none!important}
+.hero-heading h1{font-family:"Noto Sans SC",sans-serif!important;font-weight:700!important;letter-spacing:-.055em!important;line-height:1.18!important;color:#26342e}
+.hero-heading h1 em{color:#367d91!important;font-weight:600!important}
+.hero-pretitle{color:#3c6259!important;font-weight:500}
+.hero-index-panel{background:rgba(249,250,228,.68)!important;border:1px solid rgba(41,53,47,.16)!important;box-shadow:0 12px 36px rgba(63,87,48,.06)}
+.hero-index-panel>p{color:#40564c}
+.hero.storybook-hero .hero-kicker,.hero.storybook-hero .hero-edition,.hero.storybook-hero .hero-bottom p{color:#30473d}
+.ticker{background:#f2df78;color:#34443c;border-color:rgba(41,53,47,.16)}
+.film-section{background:#f5f4e8}.work-section{background:#e8f0d5}.about-section{background:#f5edcf}.contact-section{background:#d9ef9a}
+.case-art.creator-art.case-art-filled{background:#dcefc0}.case-art.content-art.case-art-filled{background:#cce9ed}.case-art.research-art.case-art-filled{background:#f3e8b8}
+.case-art-filled .art-filled-main>strong{color:#2c4138}
+.case-card-copy h3,.section-head h2,.about-content h2,.contact-section h2{font-family:"Noto Sans SC","Manrope",sans-serif;letter-spacing:-.045em}
+.section-head h2,.about-content h2{font-weight:600}
+.film-feature-redesign .film-feature-copy h3{font-weight:600;letter-spacing:-.045em}
+.section-intro,.about-copy p,.film-feature-description p{color:#5e6c61}
+.about-section .skill-tags span{background:rgba(255,255,255,.42);border-color:rgba(63,92,70,.2)}
+@media(max-width:760px){.hero.storybook-hero{background-image:linear-gradient(180deg,rgba(244,248,206,.68),rgba(244,248,206,.24) 65%,rgba(244,248,206,.6)),url("assets/home-bg.webp");background-position:54% center}.hero-heading h1{font-size:clamp(48px,11vw,76px)!important}}
