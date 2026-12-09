@@ -872,7 +872,7 @@ body{
 :root{--paper:#f5f4e8;--paper-2:#e8efd2;--ink:#29352f;--muted:#64736a;--line:rgba(41,53,47,.2);--accent:#79cbe3;--coral:#e9a18d;--storybook-lime:#d9ef78;--storybook-blue:#79cbe3;--storybook-yellow:#f5df72}
 body{font-family:"Noto Sans SC","Manrope",sans-serif;background-color:var(--paper);color:var(--ink)}
 .topline{background:rgba(247,248,231,.9);border-color:rgba(41,53,47,.18)}
-.hero.storybook-hero{background-color:#d9ef78;background-image:linear-gradient(90deg,rgba(244,248,206,.88),rgba(244,248,206,.55) 38%,rgba(244,248,206,.04) 76%),linear-gradient(0deg,rgba(244,248,206,.38),transparent 38%),url("assets/home-bg.webp");background-size:cover;background-position:center}
+.hero.storybook-hero{background-color:#d9ef78;background-image:linear-gradient(90deg,rgba(244,248,206,.88),rgba(244,248,206,.55) 38%,rgba(244,248,206,.04) 76%),linear-gradient(0deg,rgba(244,248,206,.38),transparent 38%),url("home-bg.webp");background-size:cover;background-position:center}
 .hero.storybook-hero:after{opacity:.08}
 .storybook-doodles,.storybook-runner,.case-illustration{display:none!important}
 .hero-heading h1{font-family:"Noto Sans SC",sans-serif!important;font-weight:700!important;letter-spacing:-.055em!important;line-height:1.18!important;color:#26342e}
@@ -890,7 +890,7 @@ body{font-family:"Noto Sans SC","Manrope",sans-serif;background-color:var(--pape
 .film-feature-redesign .film-feature-copy h3{font-weight:600;letter-spacing:-.045em}
 .section-intro,.about-copy p,.film-feature-description p{color:#5e6c61}
 .about-section .skill-tags span{background:rgba(255,255,255,.42);border-color:rgba(63,92,70,.2)}
-@media(max-width:760px){.hero.storybook-hero{background-image:linear-gradient(180deg,rgba(244,248,206,.68),rgba(244,248,206,.24) 65%,rgba(244,248,206,.6)),url("assets/home-bg.webp");background-position:54% center}.hero-heading h1{font-size:clamp(48px,11vw,76px)!important}}
+@media(max-width:760px){.hero.storybook-hero{background-image:linear-gradient(180deg,rgba(244,248,206,.68),rgba(244,248,206,.24) 65%,rgba(244,248,206,.6)),url("home-bg.webp");background-position:54% center}.hero-heading h1{font-size:clamp(48px,11vw,76px)!important}}
 
 /* Keep only a few softly drifting flower doodles over the supplied hero artwork */
 .hero-float-flowers{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;opacity:.42}
