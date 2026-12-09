@@ -533,3 +533,42 @@ footer{margin-top:100px}
 @media(max-width:700px){
   .wordmark.wordmark-name{font-size:10px!important;letter-spacing:.1em!important}
 }
+
+
+/* Hero refinement: clear message, balanced scale, no decorative cursor */
+.hero-editorial{
+  grid-template-columns:minmax(0,1.25fr) minmax(260px,.65fr)!important;
+  gap:clamp(34px,6vw,88px)!important;
+  align-items:center!important;
+  margin:clamp(42px,7vh,76px) auto!important;
+}
+.hero-heading h1{
+  font-family:"Noto Sans SC",sans-serif!important;
+  font-size:clamp(64px,8.4vw,124px)!important;
+  line-height:1.12!important;
+  letter-spacing:-.075em!important;
+  font-weight:800!important;
+  word-break:keep-all;
+}
+.hero-heading h1 em{
+  display:inline-block;
+  font-family:"Noto Sans SC",sans-serif!important;
+  font-style:normal!important;
+  font-weight:500!important;
+  color:#879f21!important;
+  letter-spacing:-.065em!important;
+  margin-top:.08em;
+}
+.hero-pretitle{margin-bottom:22px!important}
+.hero-index-panel{max-width:390px!important}
+.hero-index-panel>p{max-width:330px!important}
+.hero-stamp,.cursor,.hero-coordinate{display:none!important}
+@media(max-width:1000px){
+ .hero-editorial{grid-template-columns:minmax(0,1fr) minmax(220px,.7fr)!important;gap:32px!important}
+ .hero-heading h1{font-size:clamp(58px,8vw,92px)!important}
+}
+@media(max-width:760px){
+ .hero-editorial{display:block!important;margin:58px auto 44px!important}
+ .hero-heading h1{font-size:clamp(54px,12vw,82px)!important;line-height:1.16!important}
+ .hero-index-panel{margin-top:38px!important}
+}
