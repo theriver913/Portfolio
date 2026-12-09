@@ -1,23 +1,17 @@
 // Bold editorial interactions: scroll reveals, progress, magnetic cursor and smooth anchors.
 
-/* Subtle custom cursor for desktop */
+/* Custom cursor — pointer event driven, no animation loop */
 const cursorDot=document.querySelector('.cursor-dot');
 const cursorRing=document.querySelector('.cursor-ring');
-if(cursorDot&&cursorRing&&matchMedia('(hover:hover) and (pointer:fine)').matches){
-  let cursorX=0,cursorY=0,ringX=0,ringY=0;
-  addEventListener('mousemove',e=>{
-    cursorX=e.clientX;cursorY=e.clientY;
-    cursorDot.style.left=cursorX+'px';cursorDot.style.top=cursorY+'px';
+if(cursorDot&&cursorRing){
+  document.addEventListener('pointermove',event=>{
+    const x=event.clientX+'px',y=event.clientY+'px';
+    cursorDot.style.left=x;cursorDot.style.top=y;
+    cursorRing.style.left=x;cursorRing.style.top=y;
   },{passive:true});
-  const moveRing=()=>{
-    ringX+=(cursorX-ringX)*.22;ringY+=(cursorY-ringY)*.22;
-    cursorRing.style.left=ringX+'px';cursorRing.style.top=ringY+'px';
-    requestAnimationFrame(moveRing);
-  };
-  requestAnimationFrame(moveRing);
   document.querySelectorAll('a,button,[role="button"]').forEach(el=>{
-    el.addEventListener('mouseenter',()=>cursorRing.classList.add('is-hover'));
-    el.addEventListener('mouseleave',()=>cursorRing.classList.remove('is-hover'));
+    el.addEventListener('pointerenter',()=>cursorRing.classList.add('is-hover'));
+    el.addEventListener('pointerleave',()=>cursorRing.classList.remove('is-hover'));
   });
 }
 
