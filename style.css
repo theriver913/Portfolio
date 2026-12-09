@@ -1073,3 +1073,21 @@ footer{border-color:var(--line);color:#64736a}
  .hero.storybook-hero{height:auto!important;min-height:820px!important;max-height:none!important}
  .hero.storybook-hero::before{background-size:auto 100%!important;background-position:center center!important}
 }
+
+
+/* Cache-busted, direct hero artwork: no pseudo-element dependency. */
+.hero.storybook-hero{
+ background-color:#d9ef78!important;
+ background-image:url("home-bg.webp?v=20261210-3")!important;
+ background-repeat:no-repeat!important;
+ background-position:center center!important;
+ background-size:cover!important;
+}
+.hero.storybook-hero::before,
+.hero.storybook-hero::after{
+ content:none!important;
+ display:none!important;
+}
+@media(max-width:700px){
+ .hero.storybook-hero{background-position:center center!important;background-size:auto 100%!important}
+}
