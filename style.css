@@ -572,3 +572,49 @@ footer{margin-top:100px}
  .hero-heading h1{font-size:clamp(54px,12vw,82px)!important;line-height:1.16!important}
  .hero-index-panel{margin-top:38px!important}
 }
+
+
+/* Selected-work cards: replace empty abstract shapes with concrete portfolio content */
+.case-art-filled{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  justify-content:space-between!important;
+  padding:clamp(22px,3vw,42px)!important;
+  text-align:left!important;
+  color:#20211f;
+  aspect-ratio:1.55!important;
+}
+.case-card-large .case-art-filled{aspect-ratio:1.22!important;padding:clamp(26px,3.6vw,48px)!important}
+.case-art-filled .art-filled-top,
+.case-art-filled .art-filled-bottom{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  font:9px/1.4 var(--mono);letter-spacing:.1em;
+}
+.case-art-filled .art-filled-top{padding-bottom:14px;border-bottom:1px solid rgba(32,33,31,.28)}
+.case-art-filled .art-filled-main{display:flex;align-items:baseline;gap:clamp(14px,2vw,28px);margin:auto 0}
+.case-art-filled .art-filled-main>strong{
+  display:block;font:800 clamp(64px,9vw,116px)/.9 'Manrope',sans-serif;
+  letter-spacing:-.09em;white-space:nowrap;
+}
+.case-card-large .art-filled-main>strong{font-size:clamp(78px,11vw,148px)}
+.case-art-filled .art-filled-main>strong span{font-size:.34em;letter-spacing:-.03em;margin-left:5px}
+.case-art-filled .art-filled-main>p{font-size:clamp(11px,1.2vw,15px);line-height:1.9;margin:0;max-width:230px}
+.case-art-filled .art-filled-bottom{padding-top:15px;border-top:1px solid rgba(32,33,31,.28);font-size:9px;letter-spacing:0}
+.case-art-filled .art-filled-bottom b{font:600 18px/1 'Manrope',sans-serif;letter-spacing:-.04em;margin-right:4px}
+.creator-art.case-art-filled{background:#d9d3c5}
+.content-art.case-art-filled{background:#c6c8ba}
+.research-art.case-art-filled{background:#d5d0c5}
+.case-card:hover .case-art-filled .art-filled-main>strong{transform:translateY(-3px);transition:transform .3s ease}
+@media(max-width:900px){
+ .case-art-filled .art-filled-main{display:block}
+ .case-art-filled .art-filled-main>p{margin-top:12px}
+ .case-art-filled .art-filled-bottom{font-size:8px}
+ .case-art-filled .art-filled-bottom b{font-size:15px}
+}
+@media(max-width:700px){
+ .case-art-filled,.case-card-large .case-art-filled{aspect-ratio:1.35!important;padding:22px!important}
+ .case-art-filled .art-filled-main>strong,.case-card-large .art-filled-main>strong{font-size:76px}
+ .case-art-filled .art-filled-main>p{font-size:11px}
+ .case-art-filled .art-filled-top,.case-art-filled .art-filled-bottom{font-size:8px}
+}
