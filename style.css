@@ -1028,3 +1028,16 @@ footer{border-color:var(--line);color:#64736a}
     background-position:center center !important;
   }
 }
+
+
+/* Render the supplied artwork as a real image element, not a CSS background request. */
+.hero.storybook-hero{background:#d9ef78!important;isolation:isolate}
+.hero.storybook-hero .hero-background-art{
+ position:absolute!important;inset:0!important;z-index:0!important;
+ display:block!important;width:100%!important;height:100%!important;
+ object-fit:fill!important;object-position:center!important;
+ pointer-events:none!important;
+}
+.hero.storybook-hero>*:not(.hero-background-art){position:relative;z-index:2}
+.hero.storybook-hero .hero-float-flowers{z-index:1!important}
+.hero.storybook-hero:before,.hero.storybook-hero:after{display:none!important;content:none!important}
