@@ -618,3 +618,17 @@ footer{margin-top:100px}
  .case-art-filled .art-filled-main>p{font-size:11px}
  .case-art-filled .art-filled-top,.case-art-filled .art-filled-bottom{font-size:8px}
 }
+
+
+/* Restore the subtle lime cursor on desktop only */
+@media (hover:hover) and (pointer:fine){
+  body,a,button{cursor:none!important}
+  .cursor{display:block!important;position:fixed;top:0;left:0;pointer-events:none;z-index:9999;border-radius:50%;opacity:1;transform:translate(-50%,-50%)}
+  .cursor-dot{width:5px;height:5px;background:#c8ef35}
+  .cursor-ring{width:34px;height:34px;border:1px solid rgba(200,239,53,.72);background:transparent;transition:width .2s ease,height .2s ease,border-color .2s ease}
+  .cursor-ring.is-hover{width:48px;height:48px;border-color:#c8ef35;background:rgba(200,239,53,.08)}
+}
+@media (hover:none),(pointer:coarse){
+  .cursor{display:none!important}
+  body,a,button{cursor:auto!important}
+}
