@@ -1041,3 +1041,35 @@ footer{border-color:var(--line);color:#64736a}
 .hero.storybook-hero>*:not(.hero-background-art){position:relative;z-index:2}
 .hero.storybook-hero .hero-float-flowers{z-index:1!important}
 .hero.storybook-hero:before,.hero.storybook-hero:after{display:none!important;content:none!important}
+
+
+/* Definitive hero background layer: use a positioned pseudo-element with a definite hero box. */
+.hero.storybook-hero{
+ position:relative!important;
+ height:calc(100svh - 66px)!important;
+ min-height:740px!important;
+ max-height:920px!important;
+ overflow:hidden!important;
+ background:#d9ef78!important;
+ isolation:isolate!important;
+}
+.hero.storybook-hero::before{
+ content:""!important;
+ display:block!important;
+ position:absolute!important;
+ inset:0!important;
+ z-index:0!important;
+ background-image:url("./home-bg.webp")!important;
+ background-repeat:no-repeat!important;
+ background-position:center center!important;
+ background-size:cover!important;
+ opacity:1!important;
+ pointer-events:none!important;
+}
+.hero.storybook-hero::after{display:none!important;content:none!important}
+.hero.storybook-hero>*{position:relative;z-index:2}
+.hero.storybook-hero .hero-float-flowers{z-index:3!important;opacity:.45!important}
+@media(max-width:700px){
+ .hero.storybook-hero{height:auto!important;min-height:820px!important;max-height:none!important}
+ .hero.storybook-hero::before{background-size:auto 100%!important;background-position:center center!important}
+}
