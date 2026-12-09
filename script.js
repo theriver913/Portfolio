@@ -1,4 +1,26 @@
 // Bold editorial interactions: scroll reveals, progress, magnetic cursor and smooth anchors.
+
+/* Subtle custom cursor for desktop */
+const cursorDot=document.querySelector('.cursor-dot');
+const cursorRing=document.querySelector('.cursor-ring');
+if(cursorDot&&cursorRing&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+  let cursorX=0,cursorY=0,ringX=0,ringY=0;
+  addEventListener('mousemove',e=>{
+    cursorX=e.clientX;cursorY=e.clientY;
+    cursorDot.style.left=cursorX+'px';cursorDot.style.top=cursorY+'px';
+  },{passive:true});
+  const moveRing=()=>{
+    ringX+=(cursorX-ringX)*.22;ringY+=(cursorY-ringY)*.22;
+    cursorRing.style.left=ringX+'px';cursorRing.style.top=ringY+'px';
+    requestAnimationFrame(moveRing);
+  };
+  requestAnimationFrame(moveRing);
+  document.querySelectorAll('a,button,[role="button"]').forEach(el=>{
+    el.addEventListener('mouseenter',()=>cursorRing.classList.add('is-hover'));
+    el.addEventListener('mouseleave',()=>cursorRing.classList.remove('is-hover'));
+  });
+}
+
 const progress=document.querySelector('.reading-progress');
 const updateProgress=()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';};
 addEventListener('scroll',updateProgress,{passive:true});updateProgress();
