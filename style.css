@@ -780,3 +780,29 @@ footer{margin-top:100px}
  .case-card-copy{min-height:0!important;padding-top:18px!important}
  .case-card-copy h3{font-size:29px!important}
 }
+
+
+/* Bespoke editorial illustrations for selected work cards */
+.case-art-filled{position:relative!important;isolation:isolate}
+.case-art-filled .case-illustration{
+  position:absolute;right:5%;top:27%;width:39%;height:42%;
+  display:block;overflow:visible;opacity:.72;z-index:-1;
+  color:#252620;pointer-events:none;
+  transition:transform .55s cubic-bezier(.2,.7,.2,1),opacity .35s ease;
+}
+.case-art-filled .creator-illustration{width:40%;right:4%;top:28%}
+.case-art-filled .content-illustration{width:43%;right:3%;top:29%}
+.case-art-filled .insight-illustration{width:42%;right:3%;top:30%}
+.case-card:hover .case-illustration{transform:translate3d(-5px,-4px,0) scale(1.045);opacity:.95}
+.case-art-filled .art-filled-main{position:relative;z-index:1}
+.case-art-filled .art-filled-main>strong{position:relative;z-index:2}
+.case-art-filled .art-filled-main>p{position:relative;z-index:2;max-width:48%!important}
+.case-art-filled .insight-headline{max-width:54%}
+@media(max-width:1050px){
+ .case-art-filled .case-illustration{width:37%;right:3%;opacity:.55}
+ .case-art-filled .art-filled-main>p{max-width:52%!important}
+}
+@media(max-width:680px){
+ .case-art-filled .case-illustration{width:39%;right:4%;top:31%;opacity:.55}
+ .case-art-filled .art-filled-main>p{max-width:53%!important}
+}
