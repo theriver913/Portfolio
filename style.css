@@ -632,3 +632,21 @@ footer{margin-top:100px}
   .cursor{display:none!important}
   body,a,button{cursor:auto!important}
 }
+
+
+/* Cursor visibility hotfix: keep the custom pointer above all page layers */
+.cursor{
+  display:block!important;
+  position:fixed!important;
+  left:0;top:0;
+  pointer-events:none!important;
+  z-index:2147483000!important;
+  opacity:1!important;
+  visibility:visible!important;
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+}
+.cursor-dot{width:5px!important;height:5px!important;background:#c8ef35!important;border:0!important}
+.cursor-ring{width:34px!important;height:34px!important;border:1px solid rgba(200,239,53,.85)!important;background:transparent!important;transition:width .18s ease,height .18s ease,border-color .18s ease!important}
+.cursor-ring.is-hover{width:48px!important;height:48px!important;border-color:#c8ef35!important;background:rgba(200,239,53,.1)!important}
+@media(hover:hover){body{cursor:none!important}a,button{cursor:none!important}}
