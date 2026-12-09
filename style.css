@@ -1091,3 +1091,5 @@ footer{border-color:var(--line);color:#64736a}
 @media(max-width:700px){
  .hero.storybook-hero{background-position:center center!important;background-size:auto 100%!important}
 }
+
+/* Deployment trigger: hero artwork cache-busting rules are the active final layer. */
