@@ -1004,3 +1004,27 @@ footer{border-color:var(--line);color:#64736a}
  .contact-section{padding:55px 6vw 20px}
 }
 @media(prefers-reduced-motion:reduce){.float-flower{animation:none!important}}
+
+
+/* Final hero artwork correction: preserve the supplied illustration without tint or crop. */
+.hero.storybook-hero{
+  background-color:#d9ef78 !important;
+  background-image:url("home-bg.webp") !important;
+  background-position:center center !important;
+  background-size:100% 100% !important;
+  background-repeat:no-repeat !important;
+}
+.hero.storybook-hero::before{
+  content:none !important;
+  display:none !important;
+}
+.hero.storybook-hero::after{
+  content:none !important;
+  display:none !important;
+}
+@media(max-width:700px){
+  .hero.storybook-hero{
+    background-size:auto 100% !important;
+    background-position:center center !important;
+  }
+}
